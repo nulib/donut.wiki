@@ -33,6 +33,7 @@ Add to `/etc/hosts`:
 ```
 172.16.123.1    devbox.library.northwestern.edu
 ```
+note: the domain can be anything as long as it ends with `.northwestern.edu`
 
 Create `/etc/pf.anchors/rails80`
 
