@@ -35,7 +35,7 @@ Add to `/etc/hosts`:
 ```
 note: the domain can be anything as long as it ends with `.northwestern.edu`
 
-note2: you may have to update `/etc/pulse-hosts.bak` with the same information if /etc/hosts is being overwritten 
+note2: you may have to update `/etc/pulse-hosts.bak` with the same information if `/etc/hosts` is being overwritten 
 
 Create `/etc/pf.anchors/rails80`
 
