@@ -55,4 +55,6 @@
 1. Drag and drop the files in the order you want (drag by the top of the box, you'll see a "hand" cursor when hovering over the correct area)
 1. Click the "Save" button
 
+[[/gifs/donut_reorder_files.gif]]
+
 Back to [top](#top).
