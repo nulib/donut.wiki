@@ -5,6 +5,7 @@
 1. [Logging in](#login)
 2. [Adding a work](#adding-a-work)
 3. [Batch edit permissions](#batch-edit-permissions)
+4. [Reorder files in a work](#reorder-files)
 
 <a name="login" />
 
@@ -42,5 +43,16 @@
 1. Hit the "SAVE CHANGES" button
 
 [[/gifs/donut_batch_edit_permissions.gif]]
+
+<a name="reorder-files" />
+
+## 4. Reorder files in a work
+
+1. Click your username in the navigation menu and select "DASHBOARD"
+1. Click on the "Works" link in the left-hand dashboard menu under "REPOSITORY CONTENTS"
+1. Select the work you want to edit
+1. Click the "File Manager" button
+1. Drag and drop the files in the order you want (drag by the top of the box, you'll see a "hand" cursor when hovering over the correct area)
+1. Click the "Save" button
 
 Back to [top](#top).
