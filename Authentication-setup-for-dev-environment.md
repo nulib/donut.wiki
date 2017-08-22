@@ -1,9 +1,9 @@
 ## Instructions
 
-(borrowed from https://github.com/avalonmediasystem/avalon-docker/blob/development/networking.md)
+(setup borrowed from https://github.com/avalonmediasystem/avalon-docker/blob/development/networking.md)
 
 Create `/Library/LaunchDaemons/org.donut.lo0.172.16.123.1.plist`:
-    
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -27,7 +27,7 @@ Create `/Library/LaunchDaemons/org.donut.lo0.172.16.123.1.plist`:
   </dict>
 </plist>
 ```
-    
+
 Add to `/etc/hosts`:
 
 ```
@@ -35,7 +35,7 @@ Add to `/etc/hosts`:
 ```
 note: the domain can be anything as long as it ends with `.northwestern.edu`
 
-note2: you may have to update `/etc/pulse-hosts.bak` with the same information if `/etc/hosts` is being overwritten 
+note2: you may have to update `/etc/pulse-hosts.bak` with the same information if `/etc/hosts` is being overwritten
 
 Create `/etc/pf.anchors/rails80`
 
@@ -44,7 +44,7 @@ rdr pass inet proto tcp from any to 172.16.123.1 port 80 -> 127.0.0.1 port 3000
 ```
 
 Create `/Library/LaunchDaemons/org.donut.pf.rails80.plist`:
-    
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
