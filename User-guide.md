@@ -4,6 +4,7 @@
 
 1. [Logging in](#login)
 2. [Adding a work](#adding-a-work)
+3. [Batch edit permissions](#batch-edit-permissions)
 
 <a name="login" />
 
@@ -27,5 +28,19 @@
 1. The work will be uploaded in the background, refresh after a few moments to see the image load on the page.
 
 [[/gifs/donut_add_new_work.gif]]
+
+<a name="batch-edit-permissions" />
+
+## 3. Batch edit permissions
+
+1. Click your username in the navigation menu and select "DASHBOARD"
+1. Click on the "Works" link in the left-hand dashboard menu under "REPOSITORY CONTENTS"
+1. Select the works for which you want to edit permissions
+1. Click the "EDIT SELECTED" button
+1. Select the "Permissions" tab in the Batch Edit Descriptions form
+1. Change the visibility for the selected works to the desired option
+1. Hit the "SAVE CHANGES" button
+
+[[/gifs/donut_batch_edit_permissions.gif]]
 
 Back to [top](#top).
