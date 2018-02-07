@@ -74,3 +74,31 @@ Execute:
 sudo launchctl load /Library/LaunchDaemons/org.donut.lo0.172.16.123.1.plist
 sudo launchctl load /Library/LaunchDaemons/org.donut.pf.rails80.plist
 ```
+
+### Troubleshooting and Repair
+
+Sometimes the packet filter gets reset to the defaults and doesn't reload properly.
+
+If everything is set up as above and you're not getting a response, try:
+
+```shell
+sudo pf -s nat
+```
+
+Output should contain:
+```shell
+rdr pass inet proto tcp from any to 172.16.123.1 port = 80 -> 127.0.0.1 port 3334
+```
+
+If it doesn't, try resetting the packet filter:
+
+```shell
+sudo -s
+launchctl stop org.donut.pf.rails80
+launchctl unload /Library/LaunchDaemons/org.donut.pf.rails80.plist
+launchctl load /Library/LaunchDaemons/org.donut.pf.rails80.plist
+launchctl start org.donut.pf.rails80
+exit
+```
+
+Then try `sudo pf -s nat` again to see if the `172.16.123.1:80 -> 127.0.0.1:3334` filter shows up.
