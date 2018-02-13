@@ -76,7 +76,7 @@ sudo launchctl load /Library/LaunchDaemons/org.donut.pf.rails80.plist
 ```
 
 ### Troubleshooting and Repair
-Sometimes after restarting your machine, you may see the app not respond at devbox.library.northwestern.edu. Try doing unloading and reloading the plist files first:
+- Sometimes after restarting your machine, you may see the app not respond at devbox.library.northwestern.edu. Try doing unloading and reloading the plist files first:
 
 ```shell
 sudo launchctl unload /Library/LaunchDaemons/org.donut.lo0.172.16.123.1.plist
@@ -85,12 +85,12 @@ sudo launchctl unload /Library/LaunchDaemons/org.donut.pf.rails80.plist
 
 then
 
-```
+```shell
 sudo launchctl load /Library/LaunchDaemons/org.donut.lo0.172.16.123.1.plist
 sudo launchctl load /Library/LaunchDaemons/org.donut.pf.rails80.plist
 ```
 
-Sometimes the packet filter gets reset to the defaults and doesn't reload properly.
+- Sometimes the packet filter gets reset to the defaults and doesn't reload properly.
 
 If everything is set up as above and you're not getting a response, try:
 
