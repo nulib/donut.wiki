@@ -48,7 +48,7 @@ The first row of the CSV should contain headers, which are validated by `Importe
  - proposer
  - project_manager
  - task_number
- - preservation_level
+ - preservation_level (Expecting values: 1, 2, or 3)
  - project_cycle
  - status
 
