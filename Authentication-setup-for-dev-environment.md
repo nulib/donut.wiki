@@ -76,7 +76,14 @@ sudo launchctl load /Library/LaunchDaemons/org.donut.pf.rails80.plist
 ```
 
 ### Troubleshooting and Repair
-- Sometimes after restarting your machine, you may see the app not respond at devbox.library.northwestern.edu. Try doing unloading and reloading the plist files first:
+- Sometimes after restarting your machine, you may see the app not respond at devbox.library.northwestern.edu. 
+
+Try this first:
+```shell
+pfctl -F all && pfctl -f /etc/pf.anchors/rails80 && pfctl -s nat
+```
+
+If that doesn't work try doing unloading and reloading the plist files:
 
 ```shell
 sudo launchctl unload /Library/LaunchDaemons/org.donut.lo0.172.16.123.1.plist
