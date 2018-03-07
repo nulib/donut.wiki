@@ -27,7 +27,7 @@ The first row of the CSV should contain headers, which are validated by `Importe
 #### Image Model Headers ( https://github.com/nulib/donut/blob/master/app/models/image.rb )
  - abstract * 
  - alternate_title * 
- - accession_number
+ - accession_number (required and unique)
  - call_number * 
  - caption * 
  - catalog_key * 
