@@ -52,6 +52,13 @@ The first row of the CSV should contain headers, which are validated by `Importe
  - project_cycle
  - status
 
+### Workflow Metadata (https://github.com/nulib/donut/blob/master/app/models/schemas/workflow.rb)
+ - abstract
+ - box_name
+ - box_number
+ - folder_name
+ - folder_number
+
 #### Hyrax Basic Metadata Headers (https://github.com/samvera/hyrax/blob/master/app/models/concerns/hyrax/basic_metadata.rb)
  - resource_type *  
    - (value should be 'id' from here: https://github.com/nulib/donut/blob/master/config/authorities/resource_types.yml)     
