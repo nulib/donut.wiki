@@ -77,7 +77,7 @@ The first row of the CSV should contain headers, which are validated. Headers ar
 | status  | Status | Y | N | text |  Donut Admin Metadata | 
 | style_period | Style Period | N | N | URI | Donut Image Model |
 | subject | NUL Subject | N | N | text | Hyrax Basic Metadata |
-| subject_topical | Subject (Topical) | N | N | URI | Hyrax Basic Metadata |
+| subject_topical | Subject (Topical) | N | N | URI | Donut Image Model |
 | technique | Technique | N | N | URI | Donut Image Model |
 | task_number  | Task Number | Y | N | text |  Donut Admin Metadata | 
 
