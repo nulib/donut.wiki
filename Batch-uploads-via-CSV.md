@@ -32,8 +32,13 @@ The first row of the CSV should contain headers, which are validated by `Importe
 | caption  | Caption  | Y | N  |  text | Donut Image Model  |
 | catalog_key  | Catalog Key | Y | N | text | Donut Image Model |
 | creator  | Creator  | Y | N  |  text (will be URI -issue #388) | Hyrax Basic Metadata  |
-| contributor  | Contributor  | Y | N  |  text (will be URI -issue #388) | Hyrax Basic Metadata  |
+| contributor  | Contributor  | Y | N  |  text (will be URI -issue #395) | Hyrax Basic Metadata  |
+| date_created  | Date Created  | Y | N  |  text  | Hyrax Basic Metadata  |
+| description  | Description  | Y | N  |  text  | Hyrax Basic Metadata  |
 | genre | Genre | Y | N | URI | Image Model |
+| keyword | Keyword | Y | N | text | Hyrax Basic Metadata |
+| language | Language | Y | N | URI | Hyrax Basic Metadata |
+| license | License | Y | N | text - value should be 'id' from [here](https://github.com/nulib/donut/blob/master/config/authorities/licenses.yml) | Hyrax Basic Metadata |
 | nul_contributor | NUL Contributor | Y | N | text | Donut Image Model |
 | nul_creator | NUL Creator | Y | N | text | Donut Image Model |
 | physical_description (will change) | Physical Description | Y | N || text |  Donut Image Model 
@@ -44,9 +49,12 @@ The first row of the CSV should contain headers, which are validated by `Importe
 | project_name  | Project Name  | Y | N | text |  Donut Admin Metadata | 
 | proposer  | Proposer  | Y | N | text |  Donut Admin Metadata | 
 | provenance | Provenance | Y | N | text | Donut Image Model |
+| publisher | Publisher | Y | N | text | Hyrax Basic Metadata |
 | resource_type | Resource Type | Y | N | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/resource_types.yml)  | Hyrax Basic Metadata |
+| rights_statement | Rights Statement | Y | N | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/rights_statements.yml)  | Hyrax Basic Metadata |
 | status  | Status | Y | N | text |  Donut Admin Metadata | 
 | style_period | Style Period | N | N | URI | Donut Image Model |
+| subject | NUL Subject | N | N | text | Hyrax Basic Metadata |
 | technique | Technique | N | N | URI | Donut Image Model |
 | task_number  | Task Number | Y | N | text |  Donut Admin Metadata | 
 | title  | Title  | Y (for now)  | Y  | text |  Hyrax Core Metadata  | 
