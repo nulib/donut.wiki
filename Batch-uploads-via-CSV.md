@@ -24,15 +24,18 @@ The first row of the CSV should contain headers, which are validated by `Importe
 
 | Header to Use for Batch  | Label in Hyrax UI | Multi-valued (repeatable) | Required? | Content Expected | defined in |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| *accession_number*  | Accession Number  | Y  | Y  | text  | Donut Image Model  | 
-| *title*  | Title  | Y (for now)  | Y  | text |  Hyrax Core Metadata  | 
-| *admin_set_id*  |  | N  | N  | text (defaults if blank)  |   | 
-| *collection_id*  |  | ?  | N  | text (id of existing collection)  |   | 
-| *collection_title*  |  | ?  | N  | text (name of new collection to create)  |   | 
-| *file*  |  | Y  | N  | text (relative path to file(s)  |   | 
-| alternate_title  | Alternate Title  | Y | N | text || Donut Image Model  | 
+| **accession_number**  | Accession Number  | Y  | Y  | text  | Donut Image Model  | 
+| **title**  | Title  | Y (for now)  | Y  | text |  Hyrax Core Metadata  | 
+| **admin_set_id**  |  | N  | N  | text (defaults if blank)  |   | 
+| **collection_id**  |  | ?  | N  | text (id of existing collection)  |   | 
+| **collection_title**  |  | ?  | N  | text (name of new collection to create)  |   | 
+| **file**  |  | Y  | N  | text (relative path to file(s)  |   | 
+| abstract  | Abstract or Summary  | Y | N | text | Donut Workflow  | 
+| alternate_title  | Alternate Title  | Y | N | text | Donut Image Model  | 
 | based_near  | Location | Y | N | URI | Hyrax Basic Metadata |
 | bibliographic_citation  | Citation | Y | N | text | Hyrax Basic Metadata |
+| box_name  | Box Name | Y | N | text | Donut Workflow |
+| box_number  | Box Number | Y | N | text | Donut Workflow |
 | call_number  | Call Number  | Y | N  |   text | Donut Image Model  |
 | caption  | Caption  | Y | N  |  text | Donut Image Model  |
 | catalog_key  | Catalog Key | Y | N | text | Donut Image Model |
@@ -40,6 +43,8 @@ The first row of the CSV should contain headers, which are validated by `Importe
 | contributor  | Contributor  | Y | N  |  text (will be URI -issue #395) | Hyrax Basic Metadata  |
 | date_created  | Date Created  | Y | N  |  text  | Hyrax Basic Metadata  |
 | description  | Description  | Y | N  |  text  | Hyrax Basic Metadata  |
+| folder_name  | Folder Name  | Y | N  |  text  | Donut Workflow  |
+| folder_number  | Folder Number  | Y | N  |  text  | Donut Workflow  |
 | genre | Genre | Y | N | URI | Image Model |
 | identifier | Identifier | Y | N | text | Hyrax Basic Metadata |
 | keyword | Keyword | Y | N | text | Hyrax Basic Metadata |
