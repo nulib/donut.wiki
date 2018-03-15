@@ -25,19 +25,20 @@ The first row of the CSV should contain headers, which are validated by `Importe
 | Header to Use for Batch  | Label in Hyrax UI | Multi-valued (repeatable) | Required? | Content Expected | defined in |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | accession_number  | Accession Number  | N  | Y  | text  | Image Model  | 
-| title  | Title  | Y (for now)  | Y  | Hyrax Core Metadata  |  text |
-| alternate_title  | Alternate Title  | Y | N  | Image Model  |  text |
-| call_number  | Call Number  | N | N  | Image Model  |  text |
-| caption  | Caption  | N | N  | Image Model  |  text |
-| catalog_key  | Catalog Key | N | N | Image Model | text |
-| bibliographic_citation  | Citation | N | N | Hyrax Basic Metadata | text |
-| physical_description (will change)  | Physical Description | N | N | Image Model | text |
-| provenance | Provenance | N | N | Image Model | text |
-| rights_holder | Rights Holder | N | N | Image Model | text |
-| nul_creator | NUL Creator | N | N | Image Model | text |
-| nul_contributor | NUL Contributor | N | N | Image Model | text |
-| genre | Genre | N | N | Image Model | URI |
-| style_period | Style Period | N | N | Image Model | URI |
+| admin_set_id  |  | N  | N  | text (defaults if blank)  |   | 
+| title  | Title  | Y (for now)  | Y  | text |  Hyrax Core Metadata  | 
+| alternate_title  | Alternate Title  | Y | N | text || Image Model  | 
+| call_number  | Call Number  | N | N  |   text | Image Model  |
+| caption  | Caption  | N | N  |  text | Image Model  |
+| catalog_key  | Catalog Key | N | N | text | Image Model |
+| bibliographic_citation  | Citation | N | N | text | Hyrax Basic Metadata |
+| physical_description (will change) | Physical Description | N | N || text |  Image Model 
+| provenance | Provenance | N | N | text | Image Model |
+| rights_holder | Rights Holder | N | N | text | Image Model |
+| nul_creator | NUL Creator | N | N | text | Image Model |
+| nul_contributor | NUL Contributor | N | N | text | Image Model |
+| genre | Genre | N | N | URI | Image Model |
+| style_period | Style Period | N | N | URI | Image Model |
 
 
 
