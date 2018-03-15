@@ -24,21 +24,35 @@ The first row of the CSV should contain headers, which are validated by `Importe
 
 | Header to Use for Batch  | Label in Hyrax UI | Multi-valued (repeatable) | Required? | Content Expected | defined in |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| accession_number  | Accession Number  | N  | Y  | text  | Image Model  | 
+| accession_number  | Accession Number  | N  | Y  | text  | Donut Image Model  | 
 | admin_set_id  |  | N  | N  | text (defaults if blank)  |   | 
-| title  | Title  | Y (for now)  | Y  | text |  Hyrax Core Metadata  | 
-| alternate_title  | Alternate Title  | Y | N | text || Image Model  | 
-| call_number  | Call Number  | N | N  |   text | Image Model  |
-| caption  | Caption  | N | N  |  text | Image Model  |
-| catalog_key  | Catalog Key | N | N | text | Image Model |
+| alternate_title  | Alternate Title  | Y | N | text || Donut Image Model  | 
 | bibliographic_citation  | Citation | N | N | text | Hyrax Basic Metadata |
-| physical_description (will change) | Physical Description | N | N || text |  Image Model 
-| provenance | Provenance | N | N | text | Image Model |
-| rights_holder | Rights Holder | N | N | text | Image Model |
-| nul_creator | NUL Creator | N | N | text | Image Model |
-| nul_contributor | NUL Contributor | N | N | text | Image Model |
+| call_number  | Call Number  | N | N  |   text | Donut Image Model  |
+| caption  | Caption  | N | N  |  text | Donut Image Model  |
+| catalog_key  | Catalog Key | N | N | text | Donut Image Model |
 | genre | Genre | N | N | URI | Image Model |
-| style_period | Style Period | N | N | URI | Image Model |
+| nul_contributor | NUL Contributor | N | N | text | Donut Image Model |
+| nul_creator | NUL Creator | N | N | text | Donut Image Model |
+| physical_description (will change) | Physical Description | N | N || text |  Donut Image Model 
+| preservation_level  | Task Number | Y | N | text - Expecting values 1,2 or 3 | Donut Admin Metadata | 
+| project_cycle  | Project Cycle  | Y | N | text |  Donut Admin Metadata | 
+| project_description  | Project Description  | Y | N | text |  Donut Admin Metadata  | 
+| project_manager  | Project Manager  | Y | N | text |  Donut Admin Metadata | 
+| project_name  | Project Name  | Y | N | text |  Donut Admin Metadata | 
+| proposer  | Proposer  | Y | N | text |  Donut Admin Metadata | 
+| provenance | Provenance | N | N | text | Donut Image Model |
+| rights_holder | Rights Holder | N | N | text | Donut Image Model |
+| status  | Status | Y | N | text |  Donut Admin Metadata | 
+| style_period | Style Period | N | N | URI | Donut Image Model |
+| technique | Technique | N | N | URI | Donut Image Model |
+| task_number  | Task Number | Y | N | text |  Donut Admin Metadata | 
+| title  | Title  | Y (for now)  | Y  | text |  Hyrax Core Metadata  | 
+
+
+
+
+
 
 
 
