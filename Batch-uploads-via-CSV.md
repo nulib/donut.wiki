@@ -75,10 +75,10 @@ The first row of the CSV should contain headers, which are validated. Headers ar
 | rights_statement | Rights Statement | Y | N | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/rights_statements.yml)  | Hyrax Basic Metadata |
 | source  | Source | Y | N | text |  Hyrax Basic Metadata | 
 | status  | Status | Y | N | text |  Donut Admin Metadata | 
-| style_period | Style Period | N | N | URI | Donut Image Model |
-| subject | NUL Subject | N | N | text | Hyrax Basic Metadata |
-| subject_topical | Subject (Topical) | N | N | URI | Donut Image Model |
-| technique | Technique | N | N | URI | Donut Image Model |
+| style_period | Style Period | Y | N | URI | Donut Image Model |
+| subject | NUL Subject | Y | N | text | Hyrax Basic Metadata |
+| subject_topical | Subject (Topical) | Y | N | URI | Donut Image Model |
+| technique | Technique | Y | N | URI | Donut Image Model |
 | task_number  | Task Number | Y | N | text |  Donut Admin Metadata | 
 
 
