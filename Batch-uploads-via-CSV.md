@@ -27,14 +27,16 @@ The first row of the CSV should contain headers, which are validated by `Importe
 | accession_number  | Accession Number  | N  | Y  | text  | Donut Image Model  | 
 | admin_set_id  |  | N  | N  | text (defaults if blank)  |   | 
 | alternate_title  | Alternate Title  | Y | N | text || Donut Image Model  | 
-| bibliographic_citation  | Citation | N | N | text | Hyrax Basic Metadata |
-| call_number  | Call Number  | N | N  |   text | Donut Image Model  |
-| caption  | Caption  | N | N  |  text | Donut Image Model  |
-| catalog_key  | Catalog Key | N | N | text | Donut Image Model |
-| genre | Genre | N | N | URI | Image Model |
-| nul_contributor | NUL Contributor | N | N | text | Donut Image Model |
-| nul_creator | NUL Creator | N | N | text | Donut Image Model |
-| physical_description (will change) | Physical Description | N | N || text |  Donut Image Model 
+| bibliographic_citation  | Citation | Y | N | text | Hyrax Basic Metadata |
+| call_number  | Call Number  | Y | N  |   text | Donut Image Model  |
+| caption  | Caption  | Y | N  |  text | Donut Image Model  |
+| catalog_key  | Catalog Key | Y | N | text | Donut Image Model |
+| creator  | Creator  | Y | N  |  text (will be URI -issue #388) | Hyrax Basic Metadata  |
+| contributor  | Contributor  | Y | N  |  text (will be URI -issue #388) | Hyrax Basic Metadata  |
+| genre | Genre | Y | N | URI | Image Model |
+| nul_contributor | NUL Contributor | Y | N | text | Donut Image Model |
+| nul_creator | NUL Creator | Y | N | text | Donut Image Model |
+| physical_description (will change) | Physical Description | Y | N || text |  Donut Image Model 
 | preservation_level  | Task Number | Y | N | text - Expecting values 1,2 or 3 | Donut Admin Metadata | 
 | project_cycle  | Project Cycle  | Y | N | text |  Donut Admin Metadata | 
 | project_description  | Project Description  | Y | N | text |  Donut Admin Metadata  | 
@@ -42,7 +44,7 @@ The first row of the CSV should contain headers, which are validated by `Importe
 | project_name  | Project Name  | Y | N | text |  Donut Admin Metadata | 
 | proposer  | Proposer  | Y | N | text |  Donut Admin Metadata | 
 | provenance | Provenance | Y | N | text | Donut Image Model |
-| resource_type | Resource Type | Y | N | text - value should be URI (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/resource_types.yml)  | Hyrax Basic Metadata |
+| resource_type | Resource Type | Y | N | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/resource_types.yml)  | Hyrax Basic Metadata |
 | status  | Status | Y | N | text |  Donut Admin Metadata | 
 | style_period | Style Period | N | N | URI | Donut Image Model |
 | technique | Technique | N | N | URI | Donut Image Model |
