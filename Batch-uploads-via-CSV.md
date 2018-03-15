@@ -19,81 +19,26 @@ The first row of the CSV should contain headers, which are validated by `Importe
 
 ## Headers to use
  - Include headers in the first row of the spreadsheet. Available heading names to use are listed below. 
- - asterisk (*) denotes multiple fields, -- these can be repeated multiple times (repeated columns) in spreadsheet
+ - Multi-valued properties can be repeated multiple times (repeat columns in spreadsheet)
 
-#### File Header
- - file *
 
-#### Image Model Headers ( https://github.com/nulib/donut/blob/master/app/models/image.rb )
- - alternate_title * 
- - accession_number (required and unique)
- - call_number * 
- - caption * 
- - catalog_key * 
- - citation * 
- - physical_description *
- - provenance * 
- - rights_holder * 
- - nul_creator * 
- - nul_subject * 
- - nul_contributor * 
- - genre * (expects uri)
- - style_period * (expects (uri)
- - technique * (expects uri)
+| Header to Use for Batch  | Label in Hyrax UI | Multi-valued (repeatable) | Required? | Content Expected | defined in |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+| accession_number  | Accession Number  | N  | Y  | text  | Image Model  | 
+| title  | Title  | Y (for now)  | Y  | Hyrax Core Metadata  |  text |
+| alternate_title  | Alternate Title  | Y | N  | Image Model  |  text |
+| call_number  | Call Number  | N | N  | Image Model  |  text |
+| caption  | Caption  | N | N  | Image Model  |  text |
+| catalog_key  | Catalog Key | N | N | Image Model | text |
+| bibliographic_citation  | Citation | N | N | Hyrax Basic Metadata | text |
+| physical_description (will change)  | Physical Description | N | N | Image Model | text |
+| provenance | Provenance | N | N | Image Model | text |
+| rights_holder | Rights Holder | N | N | Image Model | text |
+| nul_creator | NUL Creator | N | N | Image Model | text |
+| nul_contributor | NUL Contributor | N | N | Image Model | text |
+| genre | Genre | N | N | Image Model | URI |
+| style_period | Style Period | N | N | Image Model | URI |
 
-#### Administrative Metadata Headers(https://github.com/nulib/donut/blob/master/app/models/schemas/administrative.rb)
- - project_name
- - project_description 
- - proposer
- - project_manager
- - task_number
- - preservation_level (Expecting values: 1, 2, or 3)
- - project_cycle
- - status
 
-#### Workflow Metadata (https://github.com/nulib/donut/blob/master/app/models/schemas/workflow.rb)
- - abstract*
- - box_name*
- - box_number*
- - folder_name*
- - folder_number*
 
-#### Hyrax Basic Metadata Headers (https://github.com/samvera/hyrax/blob/master/app/models/concerns/hyrax/basic_metadata.rb)
- - resource_type *  
-   - (value should be 'id' from here: https://github.com/nulib/donut/blob/master/config/authorities/resource_types.yml)     
- - creator *  
- - contributor *  
- - description *  
- - keyword *  
- - license *  
-   - value should be 'id' from here: https://github.com/nulib/donut/blob/master/config/authorities/licenses.yml
- - rights_statement *  
-   - value should be 'id' from: https://github.com/nulib/donut/blob/master/config/authorities/rights_statements.yml
- - publisher *  
- - date_created *  
- - subject *  
- - language *  (expects uri)
- - identifier *  
- - based_near *  (expects uri)
- - related_url *  
- - bibliographic_citation *  
- - source *  
-
-#### Hyrax Core Metadata Headers (https://github.com/samvera/hyrax/blob/master/app/models/concerns/hyrax/core_metadata.rb)
- - title * 
-
-#### Other Headers
-* id (leave blank for new records)
-* type (Model type, i.e. Image)
-
-#### Collection headers:
-* collection_id 
-* collection_title (if no collection_id, a new collection will be created with this name)
-* collection_accession_number (not implemented in Donut)
-* admin_set_id
-
-#### Local authority functionality uses `*_type` pattern (not implemented in Donut)
-=> e.g. author_type = "Person"
-=>      author = "Clemens, Samuel Langhorne, 1835-1910"
-We can ignore this feature import will work just fine, though it does add some complexity to the parser code.
 
