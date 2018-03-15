@@ -41,8 +41,8 @@ The first row of the CSV should contain headers, which are validated by `Importe
 | project_manager  | Project Manager  | Y | N | text |  Donut Admin Metadata | 
 | project_name  | Project Name  | Y | N | text |  Donut Admin Metadata | 
 | proposer  | Proposer  | Y | N | text |  Donut Admin Metadata | 
-| provenance | Provenance | N | N | text | Donut Image Model |
-| rights_holder | Rights Holder | N | N | text | Donut Image Model |
+| provenance | Provenance | Y | N | text | Donut Image Model |
+| resource_type | Resource Type | Y | N | text - value should be URI (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/resource_types.yml)  | Hyrax Basic Metadata |
 | status  | Status | Y | N | text |  Donut Admin Metadata | 
 | style_period | Style Period | N | N | URI | Donut Image Model |
 | technique | Technique | N | N | URI | Donut Image Model |
