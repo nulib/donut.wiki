@@ -21,6 +21,7 @@ The first row of the CSV should contain headers, which are validated. Headers ar
 * email of the depositor may optionally be included as the first line of the spreadsheet, right before the header row. If none is provided, depositor will default to the first user stored in the Hyrax database.
 
 ## Source of Headers
+Headers in the table below may become outdated if Model properties are updated. 
 * [Hyrax Core Metadata](https://github.com/samvera/hyrax/blob/master/app/models/concerns/hyrax/core_metadata.rb)
 * [Hyrax Basic Metadata](https://github.com/samvera/hyrax/blob/master/app/models/concerns/hyrax/basic_metadata.rb)
 * [Donut Image Model](https://github.com/nulib/donut/blob/master/app/models/image.rb)
