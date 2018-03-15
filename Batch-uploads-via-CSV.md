@@ -24,13 +24,12 @@ The first row of the CSV should contain headers, which are validated by `Importe
 
 | Header to Use for Batch  | Label in Hyrax UI | Multi-valued (repeatable) | Required? | Content Expected | defined in |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| accession_number  | Accession Number  | Y  | Y  | text  | Donut Image Model  | 
-| title  | Title  | Y (for now)  | Y  | text |  Hyrax Core Metadata  | 
-| admin_set_id  |  | N  | N  | text (defaults if blank)  |   | 
-| collection_id  |  | ?  | N  | text (id of existing collection)  |   | 
-| collection_title  |  | ?  | N  | text (name of new collection to create)  |   | 
+| *accession_number*  | Accession Number  | Y  | Y  | text  | Donut Image Model  | 
+| *title*  | Title  | Y (for now)  | Y  | text |  Hyrax Core Metadata  | 
+| *admin_set_id*  |  | N  | N  | text (defaults if blank)  |   | 
+| *collection_id*  |  | ?  | N  | text (id of existing collection) if blank not added to a collection  |   | 
+| *collection_title*  |  | ?  | N  | text (name of new collection to create)  |   | 
 | file  |  | Y  | N  | text (relative path to file(s)  |   | 
-| | | | | | | 
 | alternate_title  | Alternate Title  | Y | N | text || Donut Image Model  | 
 | based_near  | Location | Y | N | URI | Hyrax Basic Metadata |
 | bibliographic_citation  | Citation | Y | N | text | Hyrax Basic Metadata |
