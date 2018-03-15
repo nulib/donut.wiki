@@ -42,7 +42,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | **file**  |  | Y  | N  | text (relative path to file(s)  |   | 
 | abstract  | Abstract or Summary  | Y | N | text | Donut Workflow  | 
 | alternate_title  | Alternate Title  | Y | N | text | Donut Image Model  | 
-| based_near  | Location | Y | N | URI | Hyrax Basic Metadata |
+| based_near  | Location (Place of Publication) | Y | N | URI | Hyrax Basic Metadata |
 | bibliographic_citation  | Citation | Y | N | text | Hyrax Basic Metadata |
 | box_name  | Box Name | Y | N | text | Donut Workflow |
 | box_number  | Box Number | Y | N | text | Donut Workflow |
