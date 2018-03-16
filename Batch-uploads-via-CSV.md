@@ -20,6 +20,12 @@ The first row of the CSV should contain headers, which are validated. Headers ar
 ## Depositor (optional)
 * email of the depositor may optionally be included as the first line of the spreadsheet, right before the header row. If none is provided, depositor will default to the first user stored in the Hyrax database.
 
+## Collections and Admin Sets
+* Works must belong to one (and only one) Admin Set. If admin_set_id is not provided, works will default into Default Admin Set (? confirm)
+* Works do not need to be in a collection and may belong to more than one collection (depending on collection type)
+* If collection_id of an existing collection is provided works will belong to that collection
+* If the collection does not exist a new User collection will be created with the collection_name 
+
 ## Source of Headers
 Headers in the table below may become outdated if Model properties are updated. 
 * [Hyrax Core Metadata](https://github.com/samvera/hyrax/blob/master/app/models/concerns/hyrax/core_metadata.rb)
@@ -81,7 +87,6 @@ Headers in the table below may become outdated if Model properties are updated.
 | subject_topical | Subject (Topical) | Y | N | URI | Donut Image Model |
 | technique | Technique | Y | N | URI | Donut Image Model |
 | task_number  | Task Number | Y | N | text |  Donut Admin Metadata | 
-
 
 
 
