@@ -32,6 +32,7 @@ Headers in the table below may become outdated if Model properties are updated.
 * [Hyrax Basic Metadata](https://github.com/samvera/hyrax/blob/master/app/models/concerns/hyrax/basic_metadata.rb)
 * [Donut Image Model](https://github.com/nulib/donut/blob/master/app/models/image.rb)
 * [Donut Administrative Metadata](https://github.com/nulib/donut/blob/master/app/models/schemas/administrative.rb)
+* [Donut Common Metadata](https://github.com/nulib/donut/blob/master/app/models/schemas/common_metadata.rb)
 * [Donut Workflow Metadata](https://github.com/nulib/donut/blob/master/app/models/schemas/workflow.rb)
 
 ## Headers to use
@@ -110,7 +111,6 @@ Headers in the table below may become outdated if Model properties are updated.
 | screenwriter | Screenwriter | Y | N | URI | Donut Common Metadata |
 | sculptor | Sculptor | Y | N | URI | Donut Common Metadata |
 | sponsor | Sponsor | Y | N | URI | Donut Common Metadata |
-
 
 
 
