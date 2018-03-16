@@ -87,7 +87,29 @@ Headers in the table below may become outdated if Model properties are updated.
 | subject_topical | Subject (Topical) | Y | N | URI | Donut Image Model |
 | technique | Technique | Y | N | URI | Donut Image Model |
 | task_number  | Task Number | Y | N | text |  Donut Admin Metadata | 
-
+| architect | Architect | Y | N | URI | Donut Common Metadata |
+| artist | Artist | Y | N | URI | Donut Common Metadata |
+| author | Author | Y | N | URI | Donut Common Metadata |
+| cartographer | Cartographer | Y | N | URI | Donut Common Metadata |
+| compiler | Compiler | Y | N | URI | Donut Common Metadata |
+| composer | Composer | Y | N | URI | Donut Common Metadata |
+| designer | Designer | Y | N | URI | Donut Common Metadata |
+| director | Director | Y | N | URI | Donut Common Metadata |
+| draftsman | Draftsman | Y | N | URI | Donut Common Metadata |
+| editor | Editor | Y | N | URI | Donut Common Metadata |
+| engraver | Engraver | Y | N | URI | Donut Common Metadata |
+| illustrator | Illustrator | Y | N | URI | Donut Common Metadata |
+| librettist | Librettist | Y | N | URI | Donut Common Metadata |
+| performer | Performer | Y | N | URI | Donut Common Metadata |
+| photographer | Photographer | Y | N | URI | Donut Common Metadata |
+| presenter | Presenter | Y | N | URI | Donut Common Metadata |
+| printer | Printer | Y | N | URI | Donut Common Metadata |
+| printmaker | Printmaker | Y | N | URI | Donut Common Metadata |
+| producer | Producer | Y | N | URI | Donut Common Metadata |
+| production_manager | Production Manager | Y | N | URI | Donut Common Metadata |
+| screenwriter | Screenwriter | Y | N | URI | Donut Common Metadata |
+| sculptor | Sculptor | Y | N | URI | Donut Common Metadata |
+| sponsor | Sponsor | Y | N | URI | Donut Common Metadata |
 
 
 
