@@ -54,7 +54,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | bibliographic_citation  | Citation | Y | N | text | Hyrax Basic Metadata |
 | box_name  | Box Name | Y | N | text | Donut Workflow |
 | box_number  | Box Number | Y | N | text | Donut Workflow |
-| call_number  | Call Number  | Y | N  |   text | Donut Image Model  |
+| call_number  | Call Number  | N | N  |   text | Donut Image Model  |
 | caption  | Caption  | Y | N  |  text | Donut Image Model  |
 | catalog_key  | Catalog Key | Y | N | text | Donut Image Model |
 | creator  | Creator  | Y | N  |  text (will be URI -issue #388) | Hyrax Basic Metadata  |
