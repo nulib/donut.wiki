@@ -41,8 +41,8 @@ Headers in the table below may become outdated if Model properties are updated.
 
 | Header to Use for Batch  | Label in Hyrax UI | Multi-valued (repeatable) | Required? | Content Expected | defined in |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| **accession_number**  | Accession Number  | Y  | Y  | text  | Donut Image Model  | 
-| **type**  | Work (Model) Type  | N  | Y  | Image  |   | 
+| **accession_number**  | Accession Number  | Y  | Yes  | text  | Donut Image Model  | 
+| **type**  | Work (Model) Type  | N  | Yes  | Image  |   | 
 | **title**  | Title  | Y (for now issue #425)  | Y  | text |  Hyrax Core Metadata  | 
 | **admin_set_id**  |  | N  | N  | text (defaults if blank)  |   | 
 | **collection_id**  |  | ?  | N  | text (id of existing collection)  |   | 
@@ -59,7 +59,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | catalog_key  | Catalog Key | Y | N | text | Donut Image Model |
 | creator  | Creator  | Y | N  |  text (will be URI -issue #388) | Hyrax Basic Metadata  |
 | contributor  | Contributor  | Y | N  |  text (will be URI -issue #395) | Hyrax Basic Metadata  |
-| date_created  | Date Created  | Y | Y  |  text (EDTF date) | Hyrax Basic Metadata  |
+| date_created  | Date Created  | Y | Yes  |  text (EDTF date) | Hyrax Basic Metadata  |
 | description  | Description  | Y | N  |  text  | Hyrax Basic Metadata  |
 | folder_name  | Folder Name  | Y | N  |  text  | Donut Workflow  |
 | folder_number  | Folder Number  | Y | N  |  text  | Donut Workflow  |
@@ -71,7 +71,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | nul_contributor | NUL Contributor | Y | N | text | Donut Image Model |
 | nul_creator | NUL Creator | Y | N | text | Donut Image Model |
 | physical_description (will change) | Physical Description | Y | N | text |  Donut Image Model 
-| preservation_level  | Task Number | N | Y | text - Expecting values 1,2 or 3 | Donut Admin Metadata | 
+| preservation_level  | Task Number | N | Yes | text - Expecting values 1,2 or 3 | Donut Admin Metadata | 
 | project_cycle  | Project Cycle  | Y | N | text |  Donut Admin Metadata | 
 | project_description  | Project Description  | Y | N | text |  Donut Admin Metadata  | 
 | project_manager  | Project Manager  | Y | N | text |  Donut Admin Metadata | 
@@ -81,9 +81,9 @@ Headers in the table below may become outdated if Model properties are updated.
 | publisher | Publisher | Y | N | text | Hyrax Basic Metadata |
 | related_url | Related URL | Y | N | text | Hyrax Basic Metadata |
 | resource_type | Resource Type | Y | N | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/resource_types.yml)  | Hyrax Basic Metadata |
-| rights_statement | Rights Statement | Y | Y | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/rights_statements.yml)  | Hyrax Basic Metadata |
+| rights_statement | Rights Statement | Y | Yes | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/rights_statements.yml)  | Hyrax Basic Metadata |
 | source  | Source | Y | N | text |  Hyrax Basic Metadata | 
-| status  | Status | Y | Y | text |  Donut Admin Metadata | 
+| status  | Status | Y | Yes | text |  Donut Admin Metadata | 
 | style_period | Style Period | Y | N | URI | Donut Image Model |
 | subject | NUL Subject | Y | N | text | Hyrax Basic Metadata |
 | subject_topical | Subject (Topical) | Y | N | URI | Donut Image Model |
