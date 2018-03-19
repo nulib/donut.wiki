@@ -59,7 +59,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | catalog_key  | Catalog Key | Y | N | text | Donut Image Model |
 | creator  | Creator  | Y | N  |  text (will be URI -issue #388) | Hyrax Basic Metadata  |
 | contributor  | Contributor  | Y | N  |  text (will be URI -issue #395) | Hyrax Basic Metadata  |
-| date_created  | Date Created  | Y | N  |  text (EDTF date) | Hyrax Basic Metadata  |
+| date_created  | Date Created  | Y | Y  |  text (EDTF date) | Hyrax Basic Metadata  |
 | description  | Description  | Y | N  |  text  | Hyrax Basic Metadata  |
 | folder_name  | Folder Name  | Y | N  |  text  | Donut Workflow  |
 | folder_number  | Folder Number  | Y | N  |  text  | Donut Workflow  |
