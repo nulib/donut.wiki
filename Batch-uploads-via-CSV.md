@@ -41,7 +41,7 @@ Headers in the table below may become outdated if Model properties are updated.
 
 | Header to Use for Batch  | Label in Hyrax UI | Multi-valued (repeatable) | Required? | Content Expected | defined in |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| **accession_number**  | Accession Number  | Y  | Yes  | text  | Donut Image Model  | 
+| **accession_number**  | Accession Number  | Y  | Yes (and unique)  | text  | Donut Image Model  | 
 | **type**  | Work (Model) Type  | N  | Yes  | Image  |   | 
 | **title**  | Title  | Y (for now issue #425)  | Yes  | text |  Hyrax Core Metadata  | 
 | **admin_set_id**  |  | N  | N  | text (defaults if blank)  |   | 
