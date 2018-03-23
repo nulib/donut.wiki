@@ -70,7 +70,8 @@ Headers in the table below may become outdated if Model properties are updated.
 | license | License | Y | N | text - value should be 'id' from [here](https://github.com/nulib/donut/blob/master/config/authorities/licenses.yml) | Hyrax Basic Metadata |
 | nul_contributor | NUL Contributor | Y | N | text | Donut Image Model |
 | nul_creator | NUL Creator | Y | N | text | Donut Image Model |
-| physical_description (will change) | Physical Description | Y | N | text |  Donut Image Model 
+| physical_description material | Physical Description Material | Y | N | text |  Donut Image Model 
+| physical_description size | Physical Description Size | Y | N | text |  Donut Image Model 
 | preservation_level  | Task Number | N | Yes | text - Expecting values 1,2 or 3 | Donut Admin Metadata | 
 | project_cycle  | Project Cycle  | Y | N | text |  Donut Admin Metadata | 
 | project_description  | Project Description  | Y | N | text |  Donut Admin Metadata  | 
@@ -86,6 +87,8 @@ Headers in the table below may become outdated if Model properties are updated.
 | status  | Status | Y | Yes | text |  Donut Admin Metadata | 
 | style_period | Style Period | Y | N | URI | Donut Image Model |
 | subject | NUL Subject | Y | N | text | Hyrax Basic Metadata |
+| subject_geographical | Subject (Geographical) | Y | N | URI | Donut Image Model |
+| subject_temporal | Subject (Temporal) | Y | N | text | Donut Image Model |
 | subject_topical | Subject (Topical) | Y | N | URI | Donut Image Model |
 | technique | Technique | Y | N | URI | Donut Image Model |
 | task_number  | Task Number | Y | N | text |  Donut Admin Metadata | 
