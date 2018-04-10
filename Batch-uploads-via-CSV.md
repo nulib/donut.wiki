@@ -44,7 +44,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | **accession_number**  | Accession Number  | Y  | Yes (and unique)  | text  | Donut Image Model  | 
 | **type**  | Work (Model) Type  | N  | Yes  | Image  |   | 
-| **title**  | Title  | Y (for now issue #425)  | Yes  | text |  Hyrax Core Metadata  | 
+| **title**  | Title  | Y (single value intended)  | Yes  | text |  Hyrax Core Metadata  | 
 | **admin_set_id**  |  | N  | N  | text (defaults if blank)  |   | 
 | **collection_id**  |  | ?  | N  | text (id of existing collection)  |   | 
 | **collection_title**  |  | ?  | N  | text (name of new collection to create)  |   | 
