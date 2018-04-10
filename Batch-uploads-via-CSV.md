@@ -2,7 +2,7 @@
  - Each row of the spreadsheet will create one Image (Work)
  - Each work can have multiple files (FileSets) attached. 
    - List each additional file in a separate column (with the 'file' header)
-   - .csv files should be uploaded to the root of the s3 `donut-staging-batch` bucket (for staging). The batch will kick off as soon as the csv is uploaded to the bucket so you'll want to do this after the image files are in place.
+   - The .csv manifest file for the batch should be uploaded to the root of the s3 `donut-staging-batch` bucket (for staging). The batch will kick off as soon as the csv is uploaded to the bucket so you'll want to do this after the image files are in place.
    - image file paths should be relative to the .csv file in the S3 bucket. So if there is a file named 'nul.jpg' inside a folder named 'files', you would list 'files/nul.jpg' in the spreadsheet
  - Links to where the metadata is defined are given, if this code changes, the headings in this wiki page may become outdated. 
 
