@@ -48,7 +48,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | **admin_set_id**  |  | N  | N  | text (defaults if blank)  |   | 
 | **collection_id**  |  | ?  | N  | text (id of existing collection)  |   | 
 | **collection_title**  |  | ?  | N  | text (name of new collection to create)  |   | 
-| **file**  |  | Y  | Yes  | text (relative path to file(s)  |   | 
+| **file**  |  | Y  | Yes  | text (path to file(s) from bucket root  |   | 
 | abstract  | Abstract or Summary  | Y | N | text | Donut Workflow  | 
 | alternate_title  | Alternate Title  | Y | N | text | Donut Image Model  | 
 | based_near  | Location (Place of Publication) | Y | N | URI | Hyrax Basic Metadata |
