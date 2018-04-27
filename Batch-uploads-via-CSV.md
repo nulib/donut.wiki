@@ -45,7 +45,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | **accession_number**  | Accession Number  | Y  | Yes (and unique)  | text  | Donut Image Model  | 
 | **type**  | Work (Model) Type  | N  | Yes  | Image  |   | 
 | **title**  | Title  | Y (single value intended)  | Yes  | text |  Hyrax Core Metadata  | 
-| **admin_set_id**  |  | N  | N  | text (defaults if blank)  |   | 
+| **admin_set_id**  |  | N?  | N  | text (defaults if blank)  |   | 
 | **collection_id**  |  | ?  | N  | text (id of existing collection)  |   | 
 | **collection_title**  |  | ?  | N  | text (name of new collection to create)  |   | 
 | **file**  |  | Y  | Yes  | text (path to file(s) from bucket root  |   | 
@@ -83,9 +83,9 @@ Headers in the table below may become outdated if Model properties are updated.
 | publisher | Publisher | Y | N | text | Hyrax Basic Metadata |
 | related_url | Related URL | Y | N | text | Hyrax Basic Metadata |
 | resource_type | Resource Type | Y | N | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/resource_types.yml)  | Hyrax Basic Metadata |
-| rights_statement | Rights Statement | Y | Yes | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/rights_statements.yml)  | Hyrax Basic Metadata |
+| rights_statement | Rights Statement | Y (but only expecting one) | Yes | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/rights_statements.yml)  | Hyrax Basic Metadata |
 | source  | Source | Y | N | text |  Hyrax Basic Metadata | 
-| status  | Status | Y | Yes | text - values (id) from: https://github.com/nulib/donut/tree/master/config/authorities/status.yml |  Donut Admin Metadata | 
+| status  | Status | n | Yes | text - values (id) from: https://github.com/nulib/donut/tree/master/config/authorities/status.yml |  Donut Admin Metadata | 
 | style_period | Style Period | Y | N | URI | Donut Image Model |
 | subject | NUL Subject | Y | N | text | Hyrax Basic Metadata |
 | subject_geographical | Subject (Geographical) | Y | N | URI | Donut Image Model |
