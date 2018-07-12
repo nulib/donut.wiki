@@ -37,6 +37,7 @@ Headers in the table below may become outdated if Model properties are updated.
 * [Donut Administrative Metadata](https://github.com/nulib/donut/blob/master/app/models/schemas/administrative.rb)
 * [Donut Common Metadata](https://github.com/nulib/donut/blob/master/app/models/schemas/common_metadata.rb)
 * [Donut Workflow Metadata](https://github.com/nulib/donut/blob/master/app/models/schemas/workflow.rb)
+* [Hydra Access Controls](https://github.com/samvera/hydra-head/blob/master/hydra-access-controls/app/models/concerns/hydra/access_controls/access_right.rb)
 
 ## Headers to use
  - Include headers in the first row of the spreadsheet. Available heading names to use are listed below. 
@@ -95,6 +96,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | subject_topical | Subject (Topical) | Y | N | URI | Donut Image Model |
 | technique | Technique | Y | N | URI | Donut Image Model |
 | task_number  | Task Number | Y | N | text |  Donut Admin Metadata | 
+| visibility | Visibility | N | N | open, authenticated, or restricted | Hydra Access Controls |
 | architect | Architect | Y | N | URI | Donut Common Metadata |
 | artist | Artist | Y | N | URI | Donut Common Metadata |
 | author | Author | Y | N | URI | Donut Common Metadata |
