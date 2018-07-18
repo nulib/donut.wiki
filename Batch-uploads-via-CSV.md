@@ -74,6 +74,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | license | License | Y | N | text - value should be 'id' from [here](https://github.com/nulib/donut/blob/master/config/authorities/licenses.yml) | Hyrax Basic Metadata |
 | nul_contributor | NUL Contributor | Y | N | text | Donut Image Model |
 | nul_creator | NUL Creator | Y | N | text | Donut Image Model |
+| nul_use_statement | NUL Use Statement | Y | N | text | Donut Common Metadata |
 | physical_description material | Physical Description Material | Y | N | text |  Donut Image Model 
 | physical_description size | Physical Description Size | Y | N | text |  Donut Image Model 
 | preservation_level  | Task Number | N | Yes | text - value (id) from: https://github.com/nulib/donut/tree/master/config/authorities/preservation_level.yml | Donut Admin Metadata | 
@@ -87,6 +88,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | related_url | Related URL | Y | N | text | Hyrax Basic Metadata |
 | resource_type | Resource Type | Y | N | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/resource_types.yml)  | Hyrax Basic Metadata |
 | rights_statement | Rights Statement | Y (but only expecting one) | Yes | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/rights_statements.yml)  | Hyrax Basic Metadata |
+| rights_holder | Rights Holder | Y | N | text | Donut Image Model |
 | source  | Source | Y | N | text |  Hyrax Basic Metadata | 
 | status  | Status | n | Yes | text - values (id) from: https://github.com/nulib/donut/tree/master/config/authorities/status.yml |  Donut Admin Metadata | 
 | style_period | Style Period | Y | N | URI | Donut Image Model |
