@@ -29,6 +29,17 @@ The first row of the CSV should contain headers, which are validated. Headers ar
 * If collection_id of an existing collection is provided works will belong to that collection
 * If the collection does not exist a new User collection will be created with the collection_name 
 
+## Visibility
+The three options available for the `visibility` header are:
+* `open`
+* `authenticated`
+* `restricted`
+
+Open corresponds to `public`, `authenticated` means people logged in with a NU netid can access them, and `restricted` means private in Donut, which is also the default value
+
+The `visibility` header does *not* need to be included in the spreadsheet.
+`restricted` is the default value if nothing is provided
+
 ## Source of Headers
 Headers in the table below may become outdated if Model properties are updated. 
 * [Hyrax Core Metadata](https://github.com/samvera/hyrax/blob/master/app/models/concerns/hyrax/core_metadata.rb)
