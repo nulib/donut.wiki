@@ -29,7 +29,7 @@ The first row of the CSV should contain headers, which are validated. Headers ar
 * If collection_id of an existing collection is provided works will belong to that collection
 * If the collection does not exist a new User collection will be created with the collection_name 
 
-## Visibility
+## Visibility (optional)
 The three options available for the `visibility` header are:
 * `open`
 * `authenticated`
