@@ -120,15 +120,19 @@ Headers in the table below may become outdated if Model properties are updated.
 | artist | Artist | Y | N | URI | Donut Common Metadata |
 | author | Author | Y | N | URI | Donut Common Metadata |
 | cartographer | Cartographer | Y | N | URI | Donut Common Metadata |
+| collector | Collector | Y | N | URI | Donut Common Metadata |
 | compiler | Compiler | Y | N | URI | Donut Common Metadata |
 | composer | Composer | Y | N | URI | Donut Common Metadata |
 | designer | Designer | Y | N | URI | Donut Common Metadata |
 | director | Director | Y | N | URI | Donut Common Metadata |
+| distributor | Distrubutor | Y | N | URI | Donut Common Metadata |
+| donor | Donor | Y | N | URI | Donut Common Metadata |
 | draftsman | Draftsman | Y | N | URI | Donut Common Metadata |
 | editor | Editor | Y | N | URI | Donut Common Metadata |
 | engraver | Engraver | Y | N | URI | Donut Common Metadata |
 | illustrator | Illustrator | Y | N | URI | Donut Common Metadata |
 | librettist | Librettist | Y | N | URI | Donut Common Metadata |
+| musician | Musician | Y | N | URI | Donut Common Metadata |
 | performer | Performer | Y | N | URI | Donut Common Metadata |
 | photographer | Photographer | Y | N | URI | Donut Common Metadata |
 | presenter | Presenter | Y | N | URI | Donut Common Metadata |
@@ -139,3 +143,4 @@ Headers in the table below may become outdated if Model properties are updated.
 | screenwriter | Screenwriter | Y | N | URI | Donut Common Metadata |
 | sculptor | Sculptor | Y | N | URI | Donut Common Metadata |
 | sponsor | Sponsor | Y | N | URI | Donut Common Metadata |
+| transcriber | Transcriber | Y | N | URI | Donut Common Metadata |
