@@ -84,6 +84,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | keyword | Keyword | Y | N | text | Hyrax Basic Metadata |
 | language | Language | Y | N | URI | Hyrax Basic Metadata |
 | license | License | Y | N | text - value should be 'id' from [here](https://github.com/nulib/donut/blob/master/config/authorities/licenses.yml) | Hyrax Basic Metadata |
+| notes | Notes | Y | N | text | Donut Image Model |
 | nul_contributor | NUL Contributor | Y | N | text | Donut Image Model |
 | nul_creator | NUL Creator | Y | N | text | Donut Image Model |
 | nul_use_statement | NUL Use Statement | Y | N | text | Donut Common Metadata |
@@ -97,10 +98,13 @@ Headers in the table below may become outdated if Model properties are updated.
 | proposer  | Proposer  | Y | N | text |  Donut Admin Metadata |
 | provenance | Provenance | Y | N | text | Donut Image Model |
 | publisher | Publisher | Y | N | text | Hyrax Basic Metadata |
+| related_material | Related Material | Y | N | text | Donut Image Model |
 | related_url | Related URL | Y | N | text | Hyrax Basic Metadata |
 | resource_type | Resource Type | Y | N | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/resource_types.yml)  | Hyrax Basic Metadata |
 | rights_statement | Rights Statement | Y (but only expecting one) | Yes | text - value should be (id) from [here](https://github.com/nulib/donut/blob/master/config/authorities/rights_statements.yml)  | Hyrax Basic Metadata |
 | rights_holder | Rights Holder | Y | N | text | Donut Image Model |
+| scope_and_contents | Scope and Contents | Y | N | text | Donut Image Model |
+| series | Archival Series | Y | N | text | Donut Image Model |
 | source  | Source | Y | N | text |  Hyrax Basic Metadata |
 | status  | Status | n | Yes | text - values (id) from: https://github.com/nulib/donut/tree/master/config/authorities/status.yml |  Donut Admin Metadata |
 | style_period | Style Period | Y | N | URI | Donut Image Model |
@@ -108,6 +112,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | subject_geographical | Subject (Geographical) | Y | N | URI | Donut Image Model |
 | subject_temporal | Subject (Temporal) | Y | N | text | Donut Image Model |
 | subject_topical | Subject (Topical) | Y | N | URI | Donut Image Model |
+| table_of_contents | Table of Contents | Y | N | URI | Donut Image Model |
 | technique | Technique | Y | N | URI | Donut Image Model |
 | task_number  | Task Number | Y | N | text |  Donut Admin Metadata |
 | visibility | Visibility | N | N | open, authenticated, or restricted | Hydra Access Controls |
