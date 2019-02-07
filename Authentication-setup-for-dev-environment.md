@@ -102,7 +102,7 @@ sudo launchctl load /Library/LaunchDaemons/org.donut.pf.rails80.plist
 If everything is set up as above and you're not getting a response, try:
 
 ```shell
-sudo pf -s nat
+sudo pfctl -s nat
 ```
 
 Output should contain:
@@ -121,4 +121,4 @@ launchctl start org.donut.pf.rails80
 exit
 ```
 
-Then try `sudo pf -s nat` again to see if the `172.16.123.1:80 -> 127.0.0.1:3334` filter shows up.
+Then try `sudo pfctl -s nat` again to see if the `172.16.123.1:80 -> 127.0.0.1:3334` filter shows up.
