@@ -61,8 +61,7 @@ Headers in the table below may become outdated if Model properties are updated.
 | **type**  | Work (Model) Type  | N  | Yes  | Image  |   |
 | **title**  | Title  | Y (single value intended)  | Yes  | text |  Hyrax Core Metadata  |
 | **admin_set_id**  |  | N?  | N  | text (defaults if blank)  |   | 
-| **collection_id**  |  | ?  | N  | text (id of existing collection)  |   |
-| **collection_title**  |  | ?  | N  | text (name of new collection to create)  |   |
+| **collection_id**  |  | Y  | N  | text (id of existing collection)  |   |
 | **file**  |  | Y  | Yes  | text (path to file(s) from bucket root  |   |
 | abstract  | Abstract or Summary  | Y | N | text | Donut Workflow  |
 | alternate_title  | Alternate Title  | Y | N | text | Donut Image Model  |
