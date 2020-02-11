@@ -1,3 +1,7 @@
+### Overview
+This will allow you to run applications on the designated port (generally 3000 - but 3334 in this example) - and access them at [http://devbox.library.northwestern.edu:3000](http://devbox.library.northwestern.edu:3000). This is necessary for doing things like using WebSSO in our dev environment.
+
+
 ## Instructions
 
 (setup borrowed from https://github.com/avalonmediasystem/avalon-docker/blob/development/networking.md)
